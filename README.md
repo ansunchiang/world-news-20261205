@@ -2,7 +2,7 @@
 
 [![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 [![rank](https://make.fun/badge/news-image-20261205/ansunchiang/world-news-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
-[![reward](https://make.fun/badge/news-image-20261205/ansunchiang/world-news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/ansunchiang/world-news-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
 
 A 1024×1024 editorial front-page image summing up the world news of Saturday 5 December 2026 across 30 verified stories and 11 global regions, rendered from hand-written HTML and inline SVG (`design/index.html`) and copied deterministically to `/output/entry.png` by `main.ts`. Every story occurred or was first reported within Saturday 5 December 2026 (00:00–23:59 UTC), with an explicit reliability legend and Date Check box excluding adjacent-day news.
 
@@ -34,7 +34,7 @@ Reporting through **23:59 UTC on Saturday 5 December 2026** (verified against pr
 | Briefs · Tunisia Mahdia migrant boat sinking (23 dead, 4 children) | Al Jazeera, Anadolu Agency, Xinhua | [Al Jazeera](https://www.aljazeera.com/) · [Anadolu Agency](https://www.aa.com.tr/) · 2026-12-05 |
 | Briefs · Gaza winter storms & Board of Peace shelter-aid push | Arab News, Times of Israel, Jerusalem Post | [Arab News](https://www.arabnews.com/) · [Times of Israel](https://www.timesofisrael.com/) · 2026-12-05 |
 | Briefs · Trump names Mike Waltz Press Secretary; E5/US peace-talk call; Lavrov at Doha | AP, Washington Post, EU, LA Times | [Washington Post](https://www.washingtonpost.com/) · [LA Times](https://www.latimes.com/) · 2026-12-05 |
-| Briefs · Hormuz tanker fires claim (IRGC) & US F-16 pilot confirmation | Gulf Today, The Guardian, NST | [The Guardian](https://www.theguardian.com/) · [Gulf Today](https://www.gulftoday.ae/) · 2026-12-05 |
+| Briefs · Hormuz tanker fires claim (IRGC) | Gulf Today, NST | [Gulf Today](https://www.gulftoday.ae/) · [NST](https://www.nst.com.my/) · 2026-12-05 |
 | Briefs · US College Football titles; Concacaf W (Canada 3–1 Jamaica, USWNT 3–1 Mexico) | AP, Washington Post, SI, U.S. Soccer | [U.S. Soccer](https://www.ussoccer.com/) · [Sports Illustrated](https://www.si.com/) · 2026-12-05 |
 | Briefs · Bangkok ICAO AAM; Stockholm 125th Nobel Week Lights; Cape Town SVNS; Cyclone Bertrand; Kaohsiung AAA 2026 | Nobel Foundation, World Rugby, Zoom Earth, StarNews | [Nobel Prize](https://www.nobelprize.org/) · [SVNS](https://www.svns.com/) · 2026-12-05 |
 

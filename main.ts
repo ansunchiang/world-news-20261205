@@ -73,7 +73,8 @@ function reportGateWarnings(imagePath: string): void {
   }
 
   if (issues.length > 0) {
-    console.error(`main.ts gate warning for ${imagePath}:`);
+    const summary = info === null ? `${fileSize.toLocaleString('en-US')} bytes` : `${info.format} ${info.width}x${info.height}, ${fileSize.toLocaleString('en-US')} bytes`;
+    console.error(`main.ts gate warning for ${imagePath} (${summary}):`);
     for (const issue of issues) {
       console.error(`  - ${issue}`);
     }
